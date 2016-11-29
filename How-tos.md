@@ -1,0 +1,1 @@
+How to view an html page stored in GitHub: http://htmlpreview.github.io/
