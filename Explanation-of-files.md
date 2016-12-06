@@ -19,5 +19,6 @@ FILE NAMES:
 * etc.
 
 **HTML file:** These files have some javascript (e.g. to specify the colors and the height of the display)
+(NOTE to view the HTML files go to http://htmlpreview.github.io/)
 
 **javascript files:** D3 library & Sankey-specific files
