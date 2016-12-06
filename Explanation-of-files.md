@@ -4,12 +4,12 @@ FILE NAME: EnergyResearch.csv
 **Data conversion file:** An R file that converts the CSV file into the json format the Sankey code can read
 FILE NAME: processCSVforSankey.R
 
-Converted (json) file: Data formatted for the Sankey code
+**Converted (json) file:** Data formatted for the Sankey code
 FILE NAMES:
 * EnergyResearch.json
 * EnergyResearchSorted1.json
 * etc.
 
-HTML file: These files have some javascript (e.g. to specify the colors and the height of the display)
+**HTML file:** These files have some javascript (e.g. to specify the colors and the height of the display)
 
-javascript files: D3 library & Sankey-specific files
+**javascript files:** D3 library & Sankey-specific files
