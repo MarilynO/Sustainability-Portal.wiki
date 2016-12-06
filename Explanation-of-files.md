@@ -1,6 +1,11 @@
 **Data file**: The data is stored in a file in which each row represents a single researcher, course or staff person and the various categories they belong in (e.g. which department, which subject area). Each column represents a single category.
 FILE NAME: EnergyResearch.csv
 
+Raw data is stored in Google sheets:
+* Energy Research: https://docs.google.com/spreadsheets/d/1xJuChNyVURLH58JKKh_BvFlDw06BZMZ42PM7xT9wPHA/edit#gid=0
+* Template: https://docs.google.com/spreadsheets/d/1xJuChNyVURLH58JKKh_BvFlDw06BZMZ42PM7xT9wPHA/edit#gid=0
+* Sustainability topics: https://docs.google.com/spreadsheets/d/199n6e-JTx1YuawWeiI2z_Gdo7gJpY_xRD5FTBn96qTE/edit#gid=0
+
 **Data conversion file:** An R file that converts the CSV file into the json format the Sankey code can read
 FILE NAME: processCSVforSankey.R
 
